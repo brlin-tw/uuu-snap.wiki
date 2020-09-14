@@ -1,5 +1,5 @@
 ## Maintenance
-* [The Snapcraft Forum](https://forum.snapcraft.io)
+* [The Snapcraft Forum](https://forum.snapcraft.io/t/call-for-testing-universal-update-utility/19952)
 * [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu)
 
 ## Call for testing: Universal Update Utility
